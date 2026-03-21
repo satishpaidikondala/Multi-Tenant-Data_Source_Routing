@@ -1,0 +1,13 @@
+target/
+*.class
+*.jar
+*.war
+*.ear
+.git
+.gitignore
+.idea
+.vscode
+docker-compose.yml
+Dockerfile
+README.md
+db-init/
